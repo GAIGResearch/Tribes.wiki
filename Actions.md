@@ -42,7 +42,7 @@ Here is a list of Actions that can be executed in the game. They can be categori
 
 ## Special Ad-hoc Actions
 
- - Upgrade: converts unit in Veteran when killing 3 units
+ - Upgrade (Make Veteran): converts unit in Veteran when killing 3 units
     * Units: all
     * Notes: this action is always available when 3 units have been killed. It doesn't stop any other action.
 
@@ -120,7 +120,7 @@ All these actions are allowed if the enabling technology has been researched and
      * Water temple _(20 stars)_: On any water tile (with no port).
      * Mountain temple _(20 stars)_: On any mountain tile (with no mine).
      * Forest temple _(15 stars)_: On any free forest (with no lumber hut).
- - Create Unit: Cannot have another unit in the city tile.
+ - Spawn Unit: Cannot have another unit in the city tile.
      * Warrior _(2 stars)_ 
      * Rider _(3 stars)_ 
      * Defender _(3 stars)_ 
