@@ -136,9 +136,9 @@ All these actions are allowed if the enabling technology has been researched and
     * Units: cities
     * Notes: prompts the player with a choice between two upgrades. See https://polytopia.fandom.com/wiki/Cities
        - Level 2: Workshop or Explorer
-       - Level 3: City wall, resources
-       - Level 4: Population growth, park
-       - Level 5+: park, giant unit
+       - Level 3: City wall or resources
+       - Level 4: Population growth or park
+       - Level 5+: park or giant unit
 
  - Build monuments: a monument can be build once per game upon the completion of certain tasks after the appropriate technology has been researched.
     * They can be build in shallow waters and field tiles (without buildings or forest)
