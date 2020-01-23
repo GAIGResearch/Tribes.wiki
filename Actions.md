@@ -1,9 +1,6 @@
 Here is a list of Actions that can be executed in the game. They can be categorized as follows:
 
-
-
-Unit Actions
-------------
+# Unit Actions
 
  - Dash: move (optional) + attack (optional)
     * Units: warrior, rider, archer, swordsman, boat, ship and battleship.
@@ -43,75 +40,87 @@ Unit Actions
     * Notes: A random boost is given from here: https://polytopia.fandom.com/wiki/Ruins
  
 
-City Actions
-------------
+# City Actions
+
+All these actions are allowed if the enabling technology has been researched and there are enough stars to spend. Adjacency is assumed as up, down, left, right and diagonals. Cost indicated in _(parenthesis)_. If no cost indicated, the action is free.
+
+## Resource Actions
+
  - Fishing 
      * On tile with fish resource
+     * +1 population
+ - Gathering 
+     * On tile with fruit resource
+     * +1 population
+ - Hunting 
+     * On a tile with animal resource
      * +1 population
  - Whaling
      * On tile with whales resource
      * +10 instant stars
- - Build port
-     * On a shallow water tile
-     * +2 population
- - Build mine:
-     * On a mountain with ore tile
-     * +2 population
- - Build forge
-     * On field tiles (may have resources, but no buildings. Next to mines.)
-     * +2 population per adjacent mine.
-     * If build next to enemy mines, reduces city population (investigate?)
- - Gathering 
-     * On tile with fruit resource
-     * +1 population
- - Farming
-     * On a tile with crop
-     * +2 population
- - Windmill
-     * On field tiles (may have resources, but no buildings. Next to farms.)
-     * Only one windmill allowed per city
-     * +1 population per adjacent farm.
- - Build road
-     * On any tile that is not mountain or water tile.
-     * Can't be destroyed.
- - Build custom house
-     * On field tiles (may have resources, but no buildings. Next to ports.)
-     * +2 stars per nearby port
-     * Only one custom house per city
- - Hunting 
-     * On a tile with animal resource
-     * +1 population
  - Clear forest
      * On a tile with a forest, which is transformed into a field
      * Animal resources get destroyed.
-     * +2 instante stars
- - Build Lumber Hut
+     * +2 instant stars
+
+## Transform Actions
+
+ - Burn forest _(5 stars)_
+     * Transforms a forest (with no building) into a tile with crops.
+ - Grow Forest _(5 stars)_
+     * On a free field (may have resources, but no buildings).
+     * Transforms empty field into a forest.
+ - Destroy: 
+     * Removes any building from the city.
+
+
+## Build Actions
+
+ - Build port _(10 stars)_
+     * On a shallow water tile
+     * +2 population
+ - Build mine _(5 stars)_
+     * On a mountain with ore tile
+     * +2 population
+ - Build forge _(5 stars)_
+     * On field tiles (may have resources, but no buildings. Next to mines.)
+     * +2 population per adjacent mine.
+     * If build next to enemy mines, reduces city population (investigate?)
+ - Build Farm _(5 stars)_
+     * On a tile with crop
+     * +2 population
+ - Build Windmill _(5 stars)_
+     * On field tiles (may have resources, but no buildings. Next to farms.)
+     * Only one windmill allowed per city
+     * +1 population per adjacent farm.
+ - Build road _(2 stars)_
+     * On any tile that is not mountain or water tile.
+     * Can't be destroyed.
+ - Build custom house _(5 stars)_
+     * On field tiles (may have resources, but no buildings. Next to ports.)
+     * +2 stars per nearby port
+     * Only one custom house per city
+ - Build Lumber Hut _(2 stars)_
      * On a tile with a forest
      * +1 population
- - Build sawmill
+ - Build sawmill _(5 stars)_
      * On field tiles (may have resources, but no buildings. Next to a lumber hut.)
      * +1 population per nearby lumber hut.
      * Only one sawmill per city
- - Grow Forest:
-     * On a free field (may have resources, but no buildings).
-     * Transforms empty field into a forest.
  - Build temple. All give 100 points of score (growing with turns) and +1 population. Destroys resources. Types:
-     * Temple: On any free tile (with no building).
-     * Water temple: On any water tile (with no port).
-     * Mountain temple: On any mountain tile (with no mine).
-     * Forest temple: On any free forest (with no lumber hut).
-
-
-
-
- - 
-
-
- - Destroy: removes any building from the city
- - Burn forest: transforms a forest (with no building) into a tile with crops
- - Create: creates unit
-
-
+     * Temple _(20 stars)_: On any free tile (with no building).
+     * Water temple _(20 stars)_: On any water tile (with no port).
+     * Mountain temple _(20 stars)_: On any mountain tile (with no mine).
+     * Forest temple _(15 stars)_: On any free forest (with no lumber hut).
+ - Create Unit: Cannot have another unit in the city tile.
+     * Warrior _(2 stars)_ 
+     * Rider _(3 stars)_ 
+     * Defender _(3 stars)_ 
+     * Swordsman _(4 stars)_ 
+     * Archer _(3 stars)_ 
+     * Catapult _(8 stars)_ 
+     * Knight _(8 stars)_ 
+     * Mind Bender _(5 stars)_ 
 
 Special Ad-hoc Actions
 -----------------------
@@ -119,7 +128,7 @@ Special Ad-hoc Actions
     * Units: all
     * Notes: this action is always available when 3 units have been killed. It doesn't stop any other action.
 
- - City Level up: levels up a city 
+ - City Level up: levels a city up
     * Units: cities
     * Notes: prompts the player with a choice between two upgrades. See https://polytopia.fandom.com/wiki/Cities
 
