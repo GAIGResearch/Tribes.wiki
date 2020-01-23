@@ -17,10 +17,10 @@ Here is a list of Actions that can be executed in the game. They can be categori
  - Convert: convert
     * Units: mind bender
 
- - Upgrade boat to ship: move (optional) + attack (optional) + upgrade
+ - Upgrade boat to ship: move (optional) + attack (optional) + upgrade (optional, for 5 stars) + upgrade to battleship (optional, for 15 stars)
     * Units: boat
 
- - Upgrade ship to battleship: move (optional) + attack (optional) + upgrade
+ - Upgrade ship to battleship: move (optional) + attack (optional) + upgrade (optional, for 15 stars)
     * Units: ship
 
  - Heal Others: heals all friendly units in a range radius of 1
