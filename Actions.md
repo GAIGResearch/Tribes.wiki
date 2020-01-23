@@ -122,8 +122,8 @@ All these actions are allowed if the enabling technology has been researched and
      * Knight _(8 stars)_ 
      * Mind Bender _(5 stars)_ 
 
-Special Ad-hoc Actions
------------------------
+# Special Ad-hoc Actions
+
  - Upgrade: converts unit in Veteran when killing 3 units
     * Units: all
     * Notes: this action is always available when 3 units have been killed. It doesn't stop any other action.
