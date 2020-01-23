@@ -1,0 +1,1 @@
+- 2 players: 121 tiles (11x11)
