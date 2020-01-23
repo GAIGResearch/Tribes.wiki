@@ -17,14 +17,14 @@ Here is a list of Actions that can be executed in the game. They can be categori
  - Convert: convert
     * Units: mind bender
 
- - Heal: heal
-    * Units: mind bender
-
  - Upgrade boat to ship: move (optional) + attack (optional) + upgrade
     * Units: boat
 
  - Upgrade ship to battleship: move (optional) + attack (optional) + upgrade
     * Units: ship
+
+ - Heal Others: heals all friendly units in a range radius of 1
+    * Units: mind bender
 
  - Capture: capture (starting in city or village)
     * Units: all
@@ -39,6 +39,13 @@ Here is a list of Actions that can be executed in the game. They can be categori
     * Units: all
     * Notes: A random boost is given from here: https://polytopia.fandom.com/wiki/Ruins
  
+
+## Special Ad-hoc Actions
+
+ - Upgrade: converts unit in Veteran when killing 3 units
+    * Units: all
+    * Notes: this action is always available when 3 units have been killed. It doesn't stop any other action.
+
 
 # City Actions
 
@@ -96,6 +103,7 @@ All these actions are allowed if the enabling technology has been researched and
  - Build road _(2 stars)_
      * On any tile that is not mountain or water tile.
      * Can't be destroyed.
+     * Can be build outside city limits
  - Build custom house _(5 stars)_
      * On field tiles (may have resources, but no buildings. Next to ports.)
      * +2 stars per nearby port
@@ -122,14 +130,21 @@ All these actions are allowed if the enabling technology has been researched and
      * Knight _(8 stars)_ 
      * Mind Bender _(5 stars)_ 
 
-# Special Ad-hoc Actions
-
- - Upgrade: converts unit in Veteran when killing 3 units
-    * Units: all
-    * Notes: this action is always available when 3 units have been killed. It doesn't stop any other action.
+## Special Ad-hoc Actions
 
  - City Level up: levels a city up
     * Units: cities
     * Notes: prompts the player with a choice between two upgrades. See https://polytopia.fandom.com/wiki/Cities
+
+ - Build monuments: a monument can be build once per game upon the completion of certain tasks after the appropriate technology has been researched.
+    * They can be build in shallow waters and field tiles (without buildings or forest)
+    * +3 population, 400 score points.
+    * Altar of Peace task: not attacking an enemy for 5 turns after "Meditation" has been researched (included).
+    * Emperor's tomb task: gather 100 resources accumulated at once.
+    * Eye of God task: all board tiles are visible.
+    * Gate of power task: kill 10 units from other tribes. 
+    * Grand Bazar task: the capital has at least 5 trade routes to other cities.
+    * Park of Fortune task: when the first city is upgraded from level 1 to 2.
+    * Tower of wisdom: when all technologies have been researched.
 
 
