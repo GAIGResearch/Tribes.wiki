@@ -29,7 +29,7 @@ Here is a list of Actions that can be executed in the game. They can be categori
  - Capture: capture (starting in city or village)
     * Units: all
 
- - Heal: actively, or passively (if no actions done that turn)
+ - Recover: actively, or passively (if no actions done that turn), heals the unit
     * Units: all
 
  - Disband: removes a unit for half its prize (giant: 5 stars)
@@ -135,6 +135,10 @@ All these actions are allowed if the enabling technology has been researched and
  - City Level up: levels a city up
     * Units: cities
     * Notes: prompts the player with a choice between two upgrades. See https://polytopia.fandom.com/wiki/Cities
+       - Level 2: Workshop or Explorer
+       - Level 3: City wall, resources
+       - Level 4: Population growth, park
+       - Level 5+: park, giant unit
 
  - Build monuments: a monument can be build once per game upon the completion of certain tasks after the appropriate technology has been researched.
     * They can be build in shallow waters and field tiles (without buildings or forest)
