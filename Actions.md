@@ -148,7 +148,7 @@ All these actions are allowed if the enabling technology has been researched and
     * Eye of God task: all board tiles are visible.
     * Gate of power task: kill 10 units from other tribes. 
     * Grand Bazar task: the capital has at least 5 trade routes to other cities.
-    * Park of Fortune task: when the first city is upgraded from level 1 to 2.
+    * Park of Fortune task: when the first city is upgraded to level 5.
     * Tower of wisdom: when all technologies have been researched.
 
 
